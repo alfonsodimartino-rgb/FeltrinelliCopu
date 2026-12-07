@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Libreria Demo – Libri, Film, Musica, Giochi e Cartoleria</title>
+  <meta name="description" content="Progetto dimostrativo: replica della struttura della home page di una libreria online.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 1. Top utility bar -->
+<div class="topbar">
+  <div class="container topbar-inner">
+    <span class="topbar-msg">Consegna gratis in Italia per ordini online da 25€</span>
+    <nav class="topbar-links" aria-label="Link utili">
+      <a href="#">Carta Fedeltà</a><a href="#">Gift Card</a><a href="#">Negozi</a>
+      <a href="#">Punti di ritiro</a><a href="#">Eventi</a><a href="#">Convenzioni</a><a href="#">Assistenza clienti</a>
+    </nav>
+  </div>
+</div>
+
+<!-- 2. Header -->
+<header class="header">
+  <div class="container header-inner">
+    <button class="icon-btn hamburger" id="menuToggle" aria-label="Apri menu" aria-expanded="false">☰</button>
+    <a href="#" class="logo" aria-label="Home">Libreria<span>Demo</span></a>
+    <form class="search" role="search" onsubmit="return false">
+      <input type="search" placeholder="Cerca libri, film, musica, giochi…" aria-label="Cerca">
+      <button type="submit" aria-label="Cerca">🔍</button>
+    </form>
+    <div class="header-actions">
+      <a href="#" class="icon-btn" aria-label="Account">👤</a>
+      <a href="#" class="icon-btn" aria-label="Lista desideri">♡<span class="badge">0</span></a>
+      <a href="#" class="icon-btn" aria-label="Carrello">🛒<span class="badge" id="cartCount">0</span></a>
+    </div>
+  </div>
+
+  <!-- 3. Main navigation -->
+  <nav class="mainnav" id="mainnav" aria-label="Categorie">
+    <ul class="container">
+      <li><a href="#">Libri</a></li>
+      <li><a href="#">Romance</a></li>
+      <li><a href="#">Bambini e ragazzi</a></li>
+      <li><a href="#">Fumetti e manga</a></li>
+      <li><a href="#">Libri in inglese</a></li>
+      <li><a href="#">eBook e audiolibri</a></li>
+      <li><a href="#">Film</a></li>
+      <li><a href="#">CD e Vinili</a></li>
+      <li><a href="#">Cartoleria</a></li>
+      <li><a href="#">Giochi</a></li>
+      <li class="accent"><a href="#">Guida al Natale</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <!-- 4. Hero carousel -->
+  <section class="container hero" aria-label="In evidenza">
+    <div class="carousel" id="carousel">
+      <div class="slides" id="slides"></div>
+      <button class="car-btn prev" aria-label="Precedente">‹</button>
+      <button class="car-btn next" aria-label="Successivo">›</button>
+      <div class="dots" id="dots"></div>
+    </div>
+  </section>
+
+  <!-- Banner secondari -->
+  <section class="container mini-banners">
+    <a href="#" class="mini b1"><strong>Dona con noi</strong><span>Sostieni progetti per l'infanzia</span></a>
+    <a href="#" class="mini b2"><strong>Carta Cultura Giovani</strong><span>Valida fino al 31 dicembre</span></a>
+    <a href="#" class="mini b3"><strong>Carta del Docente</strong><span>Spendi il tuo credito residuo</span></a>
+  </section>
+
+  <!-- 5. Classifica con tab -->
+  <section class="container section">
+    <div class="section-head"><h2>La classifica del giorno</h2></div>
+    <div class="tabs" id="tabs" role="tablist">
+      <button class="tab active" data-tab="libri" role="tab">Libri</button>
+      <button class="tab" data-tab="film" role="tab">Film</button>
+      <button class="tab" data-tab="musica" role="tab">Musica</button>
+      <button class="tab" data-tab="giochi" role="tab">Giochi</button>
+    </div>
+    <ol class="chart" id="chart"></ol>
+  </section>
+
+  <!-- Sezioni prodotto -->
+  <section class="container section"><div class="section-head"><h2>Novità da non perdere</h2><a href="#">Vedi tutti</a></div><div class="row" data-grid="novita"></div></section>
+
+  <section class="container promo-wide p1">
+    <div><h3>Un libro con dedica</h3><p>Acquistalo online e ricevi una storia inedita in regalo.</p><a href="#" class="btn">Scopri di più</a></div>
+  </section>
+
+  <section class="container section">
+    <div class="section-head"><h2>A proposito di libri</h2></div>
+    <div class="trio">
+      <a href="#" class="tile t1"><span>Premio letterario ragazze e ragazzi</span></a>
+      <a href="#" class="tile t2"><span>I migliori libri dell'anno</span></a>
+      <a href="#" class="tile t3"><span>Classici con nuove vibes</span></a>
+    </div>
+  </section>
+
+  <section class="container section"><div class="section-head"><h2>In prenotazione</h2><a href="#">Vedi tutti</a></div><div class="row" data-grid="prenotazione"></div></section>
+
+  <section class="container section"><div class="section-head"><h2>Gli ultimi arrivi dei nostri editori</h2><a href="#">Vedi tutti</a></div><div class="row" data-grid="editori"></div></section>
+
+  <section class="container promo-wide p2">
+    <div><h3>Gli irrinunciabili per…</h3><p>10 libri consigliati da un autore d'eccezione.</p><a href="#" class="btn">Sfoglia la selezione</a></div>
+  </section>
+
+  <section class="container promo-wide p3">
+    <div><h3>Le fotografie d'autore</h3><p>Stampe fotografiche da collezione, edizione limitata.</p><a href="#" class="btn">Vai alla collezione</a></div>
+  </section>
+
+  <section class="container section">
+    <div class="section-head"><h2>Le promozioni in evidenza</h2><a href="#">Tutte le promozioni</a></div>
+    <div class="promo-grid" id="promoGrid"></div>
+  </section>
+
+  <section class="container section"><div class="section-head"><h2>Il meglio in vinile</h2><a href="#">Vedi tutti</a></div><div class="row" data-grid="vinile"></div></section>
+  <section class="container section"><div class="section-head"><h2>Giochi e giocattoli</h2><a href="#">Tutti i giochi</a></div><div class="row" data-grid="giochi"></div></section>
+  <section class="container section"><div class="section-head"><h2>Cartoleria</h2><a href="#">Tutta la cartoleria</a></div><div class="row" data-grid="cartoleria"></div></section>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <div class="container nl-inner">
+      <div><h2>Iscriviti alla newsletter</h2><p>Novità, offerte e consigli di lettura direttamente nella tua casella.</p></div>
+      <form onsubmit="event.preventDefault(); this.querySelector('button').textContent='Grazie!'">
+        <input type="email" placeholder="La tua email" required aria-label="Email">
+        <button type="submit">Iscriviti</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Partner -->
+  <section class="container section">
+    <div class="section-head"><h2>I nostri partner</h2></div>
+    <div class="partners"><span>Partner A</span><span>Partner B</span><span>Partner C</span><span>Partner D</span></div>
+  </section>
+</main>
+
+<!-- 6. Footer -->
+<footer class="footer">
+  <div class="container">
+    <p class="ship"><a href="#">Spese di consegna</a></p>
+    <div class="footer-cols">
+      <div><h4>Libri</h4><ul><li><a href="#">Libri in italiano</a></li><li><a href="#">Libri Outlet</a></li><li><a href="#">eBook</a></li><li><a href="#">Audiolibri</a></li></ul></div>
+      <div><h4>Musica</h4><ul><li><a href="#">CD</a></li><li><a href="#">Vinili</a></li></ul></div>
+      <div><h4>Film</h4><ul><li><a href="#">Film</a></li><li><a href="#">Serie TV</a></li></ul></div>
+      <div><h4>Giocattoli</h4><ul><li><a href="#">Giochi e giocattoli</a></li></ul></div>
+      <div><h4>Cartoleria</h4><ul><li><a href="#">Agende</a></li><li><a href="#">Taccuini</a></li></ul></div>
+      <div><h4>Idee regalo</h4><ul><li><a href="#">Idee regalo</a></li><li><a href="#">Merchandising</a></li><li><a href="#">eReader</a></li></ul></div>
+    </div>
+    <div class="footer-mid">
+      <div class="social"><a href="#">Facebook</a><a href="#">Instagram</a><a href="#">X</a><a href="#">YouTube</a><a href="#">TikTok</a></div>
+      <div class="apps"><a href="#" class="store">App Store</a><a href="#" class="store">Google Play</a></div>
+    </div>
+    <div class="pay"><span>Visa</span><span>Mastercard</span><span>Amex</span><span>PayPal</span><span>Postepay</span><span>Klarna</span></div>
+    <div class="legal">
+      <a href="#">Accessibilità</a><a href="#">Codice etico</a><a href="#">Condizioni d'uso</a><a href="#">Cookie policy</a><a href="#">Garanzia legale</a>
+      <p>Sito dimostrativo a scopo didattico. Non affiliato ad alcun marchio reale. Tutti i dati sono fittizi.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
